@@ -16,7 +16,7 @@ binaries — hackingtool opens those instead of installing them.
 > **Authorized targets only.** Every tool here is for systems you own or have
 > written permission to test.
 
-Back to the [README](../README.md) · [How to use hackingtool](HOW-TO-USE.md)
+Back to the [README](../README.md) · [How to use hackingtool](HOW-TO-USE.md) · [Tool benefits guide](TOOL-BENEFITS.md)
 
 ---
 

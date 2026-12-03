@@ -463,6 +463,7 @@ only ever summarize findings that exist.
 |---|---|
 | [How to use hackingtool](docs/HOW-TO-USE.md) | numbered walkthroughs: first run, `/find`, `/goal`, `/config`, background panes, headless mode |
 | [Tool catalog](docs/TOOLS.md) | every tool, by category, with links and tags |
+| [Tool benefits guide](docs/TOOL-BENEFITS.md) | what each tool is and how it benefits an authorized engagement |
 | [Operator playbook](src/hackingtool/skill/OPERATOR.md) | the charter and grounding rules the AI layer runs under (also `/skill`) |
 | [SECURITY.md](SECURITY.md) | disclosure policy, release verification, threat model |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | catalog-first tool additions, the gate your PR must pass |
